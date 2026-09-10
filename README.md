@@ -2,7 +2,7 @@
 
 I'm **Faraj Mekkawi**, a Junior Software Developer and Computer Science graduate from Lebanon.
 
-[LinkedIn](https://www.linkedin.com/in/faraj-mekkawi-b2b00b1ba/) • [Email](mailto:mekkawifaraj@gmail.com)
+[LinkedIn](https://www.linkedin.com/in/faraj-m-b2b00b1ba/) • [Email](mailto:mekkawifaraj@gmail.com)
 
 ### Currently
 
